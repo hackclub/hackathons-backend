@@ -27,10 +27,6 @@ updates:
     allow:
       - dependency-type: "all"
     groups:
-      development-dependencies:
-        dependency-type: "development"
-        exclude-patterns: ["rails", "kamal"]
-        update-types: ["minor", "patch"]
       routine-gems:
         patterns: ["*"]
         exclude-patterns: ["rails", "kamal"]
