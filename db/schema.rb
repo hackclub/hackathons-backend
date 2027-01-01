@@ -12,7 +12,7 @@
 
 ActiveRecord::Schema[8.2].define(version: 2026_03_13_012659) do
   # These are extensions that must be enabled in order to support this database
-  enable_extension "pg_catalog.plpgsql"
+  enable_extension "plpgsql"
 
   create_table "active_storage_attachments", force: :cascade do |t|
     t.bigint "blob_id", null: false
@@ -159,7 +159,7 @@ ActiveRecord::Schema[8.2].define(version: 2026_03_13_012659) do
 
   create_table "hackathon_swag_requests", force: :cascade do |t|
     t.datetime "created_at", null: false
-    t.datetime "delivered_at", precision: nil
+    t.datetime "delivered_at"
     t.bigint "hackathon_id", null: false
     t.bigint "mailing_address_id", null: false
     t.datetime "updated_at", null: false
@@ -385,7 +385,7 @@ ActiveRecord::Schema[8.2].define(version: 2026_03_13_012659) do
   create_table "user_sessions", force: :cascade do |t|
     t.bigint "authentication_id", null: false
     t.datetime "created_at", null: false
-    t.datetime "last_accessed_at", precision: nil
+    t.datetime "last_accessed_at"
     t.string "token", null: false
     t.datetime "updated_at", null: false
     t.index ["authentication_id"], name: "index_user_sessions_on_authentication_id"
