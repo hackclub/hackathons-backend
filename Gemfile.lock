@@ -138,8 +138,8 @@ GEM
     aws-sdk-kms (1.150.0)
       aws-sdk-core (~> 3, >= 3.279.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-locationservice (1.108.0)
-      aws-sdk-core (~> 3, >= 3.278.0)
+    aws-sdk-locationservice (1.109.0)
+      aws-sdk-core (~> 3, >= 3.279.0)
       aws-sigv4 (~> 1.5)
     aws-sdk-s3 (1.250.0)
       aws-sdk-core (~> 3, >= 3.278.0)
@@ -576,7 +576,7 @@ CHECKSUMS
   aws-partitions (1.1330.0) sha256=57c66e575c7cc638494e3c1d7104e5e1fa5ed91fb41fe49cc57d3173d309b007
   aws-sdk-core (3.279.0) sha256=a7726f7826240611df27c9592f5363700004a939312ca993699a7c783f7519d9
   aws-sdk-kms (1.150.0) sha256=327f5ad2c07b4dde24376657ce5c31bd5291efe68e60db97c8f9b4a6c757407d
-  aws-sdk-locationservice (1.108.0) sha256=253b30c1502a0dee16ef3c0e8b480378203efde31c1b5360173f73f2a81b25da
+  aws-sdk-locationservice (1.109.0) sha256=b023a1f71b927471baec5fa7caa7c496071d8a232fb1eb7644bd2d1d44a40f6c
   aws-sdk-s3 (1.250.0) sha256=013492ff30cf160f759cfeb271d377c9db464fcb04112b9b289efc85dd71abdf
   aws-sigv4 (1.12.1) sha256=6973ff95cb0fd0dc58ba26e90e9510a2219525d07620c8babeb70ef831826c00
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
