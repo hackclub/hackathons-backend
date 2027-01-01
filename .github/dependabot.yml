@@ -3,9 +3,16 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "weekly"
+      day: "monday"
       time: "09:00"
       timezone: "America/New_York"
+    cooldown:
+      default-days: 3
+    groups:
+      github-actions:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
 
   - package-ecosystem: "bundler"
     directory: "/"
@@ -14,12 +21,13 @@ updates:
       day: "monday"
       time: "10:00"
       timezone: "America/New_York"
-    groups:
-      development-dependencies:
-        dependency-type: "development"
-      aws-sdk:
-        patterns:
-          - "aws-*"
+    cooldown:
+      default-days: 3
+    open-pull-requests-limit: 10
     allow:
       - dependency-type: "all"
-    open-pull-requests-limit: 10
+    groups:
+      routine-gems:
+        patterns: ["*"]
+        exclude-patterns: ["rails", "kamal"]
+        update-types: ["minor", "patch"]
